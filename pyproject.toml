@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-loop-thrash-detector"
+version = "0.1.0"
+description = "Detects coding-agent edit-test-revert flip-flops, identical repeated tool calls, and stagnant error-hash loops from JSONL/structured step logs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+agent-loop-thrash-detector = "agent_loop_thrash_detector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["agent_loop_thrash_detector*"]
